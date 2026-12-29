@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat amplio alineado a la izquierda",
+    "description": "Rellena la conversación principal y el compositor desde la izquierda, usando el ancho disponible de la columna central y reservando una franja derecha para el panel flotante de sesión. Se ajusta al abrir o cerrar las barras laterales; en columnas centrales estrechas, el espacio reservado se reduce para mantener usable la conversación. Las conversaciones integradas y otros paneles no cambian. Los controles integrados para arrastrar el ancho no están disponibles mientras está activado; desactiva el plugin para recuperar el ancho predeterminado."
+  }
+}

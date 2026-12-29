@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Linksbündig breiter Chat",
+    "description": "Füllt den Hauptchat und das Eingabefeld von links über die verfügbare Breite der mittleren Spalte und hält rechts einen Bereich für das schwebende Sitzungspanel frei. Passt sich beim Öffnen oder Schließen von Seitenleisten an; bei sehr schmaler mittlerer Spalte verkleinert sich der reservierte Bereich, damit der Chat lesbar bleibt. Eingebettete Chats und andere Bereiche bleiben unverändert. Die integrierten Ziehpunkte für die Breite stehen während der Aktivierung nicht zur Verfügung; zum Wiederherstellen der Standardbreite das Plugin deaktivieren."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat largo alinhado à esquerda",
+    "description": "Preenche a conversa principal e o compositor a partir da esquerda, usando toda a largura disponível da coluna central e reservando uma faixa à direita para o painel de sessão flutuante. Ajusta-se ao abrir ou fechar as barras laterais; em colunas centrais estreitas, a área reservada diminui para manter a conversa utilizável. Conversas incorporadas e outros painéis permanecem inalterados. As alças integradas de arrastar a largura ficam indisponíveis enquanto ativado; desative o plug-in para restaurar a largura padrão."
+  }
+}

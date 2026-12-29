@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat large aligné à gauche",
+    "description": "Remplit la conversation principale et le compositeur depuis la gauche, en utilisant la largeur disponible de la colonne centrale et en réservant une bande à droite pour le panneau de session flottant. S’adapte à l’ouverture ou à la fermeture des panneaux latéraux ; sur une colonne centrale étroite, la réserve diminue pour que la conversation reste lisible. Les conversations intégrées et les autres panneaux restent inchangés. Les poignées intégrées de redimensionnement ne sont pas disponibles pendant l’activation ; désactivez le plugin pour retrouver la largeur par défaut."
+  }
+}

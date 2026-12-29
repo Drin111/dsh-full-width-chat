@@ -1,0 +1,62 @@
+{
+  "name": "dsh-full-width-chat",
+  "version": "1.1.0",
+  "license": "MIT",
+  "description": "Left-fills the main DSH conversation and composer while reserving space for the floating Session panel.",
+  "type": "module",
+  "author": "Drin111 (https://github.com/Drin111)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Drin111/dsh-full-width-chat.git"
+  },
+  "homepage": "https://github.com/Drin111/dsh-full-width-chat#readme",
+  "bugs": {
+    "url": "https://github.com/Drin111/dsh-full-width-chat/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "chat",
+    "layout",
+    "ui"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "README.zh.md",
+    "icon.svg",
+    "LICENSE",
+    "screenshots.json",
+    "docs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Left-aligned wide chat",
+    "description": "Fills the main conversation and composer from the left, using the available center width while reserving a right-hand band for the floating Session panel. Reflows when sidebars open or close; on narrow center columns the reserve shrinks to keep the conversation usable. Embedded conversations and other panels keep their layout. The built-in width-drag handles are unavailable while enabled; disable the plugin to restore the default width."
+  }
+}
